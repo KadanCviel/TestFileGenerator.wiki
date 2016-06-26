@@ -2,7 +2,7 @@ Welcome to the Test File Generator wiki!
 
 This tool provide a mean to fast create binary file with different size.
 The file content contain mix of repeating pattern (0x00, 0x01, 0x02,.. ,0xfe,0xff) of 255 bytes 
-which appears after index with size of (1,2 or 3) bytes, depend on the files size.
+which appears after index with size of (1,2 or 3) bytes, depend on the files size.                       
 (Index Size = 1[Bytes] when File Size less then 128[KBytes])                                        
 (Index Size = 2[Bytes] when File Size less then 48[MBytes])                                          
 (Index Size = 3[Bytes] when File Size more then 48[MBytes])                                        
