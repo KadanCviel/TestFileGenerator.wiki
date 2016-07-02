@@ -9,4 +9,6 @@ which appears after index with size of (1,2 or 3) bytes, depend on the files siz
 This feature is plan to make easy diff between the original file and the file received after test
 Test can be sending file from end to end or storing file into storage device (sd-card) and reading it back.
 The test purpose is to find if both files are identical or after test file have "holes" or extra data with repeated pattern or if the files add random data or if the original data partly occurred.
- 
+
+For Run time environment download ‎Microsoft .NET Framework 4 from: 
+https://www.microsoft.com/he-il/download/details.aspx?id=40779
