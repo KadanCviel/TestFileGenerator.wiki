@@ -6,9 +6,13 @@ which appears after index with size of (1,2 or 3) bytes, depend on the files siz
 (Index Size = 1[Bytes] when File Size less then 128[KBytes])                                        
 (Index Size = 2[Bytes] when File Size less then 48[MBytes])                                          
 (Index Size = 3[Bytes] when File Size more then 48[MBytes])                                        
-This feature is plan to make easy diff between the original file and the file received after test
-Test can be sending file from end to end or storing file into storage device (sd-card) and reading it back.
-The test purpose is to find if both files are identical or after test file have "holes" or extra data with repeated pattern or if the files add random data or if the original data partly occurred.
+This tool purpose is to make diff easy diff between the original file and the file after some test.
+Test Examples:
+1) send file from Originator Side to Terminator Side, compare the Originator file and the Terminator file. If both files are identical the test pass. 
+2) Store the Original file into storage device (e.g. sd-card) and reading it back, compare the Original file to the read file. If both files are identical the test pass.
+
+If the files (before the test and after the test) are not identical, the file content will make it easy to
+detect "holes" in the files after test and if the holes appears random or with repeated offset pattern.
 
 For Run time environment download ‎Microsoft .NET Framework 4 from: 
 https://www.microsoft.com/he-il/download/details.aspx?id=40779
