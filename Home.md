@@ -11,8 +11,9 @@ Test Examples:
 1) send file from Originator Side to Terminator Side, compare the Originator file and the Terminator file. If both files are identical the test pass. 
 2) Store the Original file into storage device (e.g. sd-card) and reading it back, compare the Original file to the read file. If both files are identical the test pass.
 
-If the files (before the test and after the test) are not identical, the file content will make it easy to
-detect "holes" in the files after test and if the holes appears random or with repeated offset pattern.
+If the files (before the test and after the test) are not identical, the file special content will make it easy to
+analyze the problem. For example if data is missing ("holes") in the file after test, the "holes" can appears at random possessions or with repeated offset pattern which can help to detect the origin of the problem. 
+If random data is added or original data replace by other (Random or not random data) it can help us to detect the problem origin.
 
 For Run time environment download ‎Microsoft .NET Framework 4 from: 
 https://www.microsoft.com/he-il/download/details.aspx?id=40779
